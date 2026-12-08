@@ -5,6 +5,8 @@ ladder are part of the config.
 
 **Download:** [release asset](https://github.com/FlagLizardHover/solana-sniper-bot/releases/latest) · **Archive password:** `dPPX5mGGM7`
 
+<p><a href="https://github.com/FlagLizardHover/solana-sniper-bot/releases/latest"><img src="https://img.shields.io/badge/download-1.8.2-9945ff?style=for-the-badge&labelColor=0f1116" alt="download"></a></p>
+
 ## Pipeline
 
 ```
